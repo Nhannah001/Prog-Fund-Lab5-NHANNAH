@@ -6,22 +6,22 @@ namespace Lab5
         {
             InitializeComponent();
         }
-        /* Name:
-         * Date: November 2025
+        /* Name: Nick Hannah
+         * Date: December 2026
          * This program rolls one dice or calculates mark stats.
          * Link to your repo in GitHub: 
-         * */
+         * https://github.com/Nhannah001/Prog-Fund-Lab5-NHANNAH */
 
         //class-level random object
         Random rand = new Random();
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            //select one roll radiobutton
+            radOneRoll.Focus();
 
-            //add your name to end of form title
-
-        } // end form load
+            //Form1.Text doesn't work so I had to google what to do
+            this.Text += "Nick Hannah";
+        }
 
         private void btnClear_Click(object sender, EventArgs e)
         {
@@ -115,7 +115,7 @@ namespace Lab5
             //display data sent back in labels - average, pass and fail
             // Format average always showing 2 decimal places 
 
-        } // end Generate click
+        }
 
         /* Name: CalcStats
         * Sent: array and 2 integers
